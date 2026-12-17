@@ -1,0 +1,273 @@
+/* Quickfix/reset af browser */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    color:rgb(255, 0, 0);
+    font-family: Helvetica, Arial, sans-serif;
+    background: url(img/dog-paw-footprint.png);
+    /* fixed betyder, at billedet IKKE rykker med */
+    /* background-attachment:  fixed;  */
+}
+
+
+header{
+    position: fixed;
+    width: 100%;
+    color:rgba(255, 255, 255, 1);
+    background-color:rgba(140, 65, 11, .7);
+    z-index: 99;
+} 
+
+#header h1{
+    font-size: 1.6em;
+}
+
+
+
+
+
+/* #hero{
+    background-image:       url("img/overlay.png"),     url("../img/dogs_group.jpg");
+    background-position:    top left,				    center center;
+    background-repeat:      repeat,					    no-repeat;
+    background-size:        auto,						cover;
+    background-attachment:  scroll,				        fixed;
+    height: 60vh;
+} */
+
+
+
+
+#hero{
+    background-image:           url("../img/dogs_group.jpg");
+    background-position:        center center;
+    background-repeat:          no-repeat;
+    background-size:            cover;
+    background-attachment:      fixed;
+    height: 60vh;
+}
+
+
+
+/* fghjklfghjkl */
+main{
+    padding: 4em 0;
+    background-color:rgba(140, 65, 11, .3);
+}
+
+
+#main{
+    padding: 4em 0;
+}
+
+
+/* ------------------------------------------------------------
+
+NAVIGRATION 
+
+------------------------------------------------------------- */
+.navbar, .navbar h1, .navbar a {
+    color: bisque;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.navbar .nav-item{
+    margin: 0 15px;
+}
+
+
+.slogan{
+    font-size: .9em;
+    line-height: 12px;
+}
+
+
+
+
+/* ------------------------------------------------------------
+
+
+  
+
+------------------------------------------------------------- */
+
+.img_frame{
+    overflow: hidden;
+    margin-bottom: 1em;
+    max-width: 450px;
+}
+
+.img_frame img{
+    max-width: 450px;
+    width: 100%;
+    transition: transform 3s; /* Animation */
+}
+
+.img_frame img:hover{
+    transform: scale(5);
+}
+
+
+/* Headlines */
+h2.headline{
+    text-align: center;
+    margin: 1em 0;
+}
+
+a:hover {
+    cursor: pointer;
+}
+
+
+/* 
+    Style AF knapper 
+*/
+.btn{
+    margin-bottom: 1em;
+}
+
+.cats-wrapper{
+    position: relative;
+    left: 85%;
+    bottom: 40px;
+    width: 145px;
+}
+    
+.cats{
+    color: white;
+    position: absolute; 
+}
+
+.float-right{
+    float: right;
+}
+/* 
+    FORM STYLE 
+*/
+.feedback-input {
+    font-weight:500;
+    font-size: 18px;
+    border-radius: 5px;
+    line-height: 22px;
+    background-color: transparent;
+    transition: all 0.3s;
+    padding: 13px;
+    margin-bottom: 15px;
+    width:100%;
+    box-sizing: border-box;
+    outline:0;
+  }
+
+form {
+    margin:50px auto; 
+}
+
+textarea {
+    height: 150px;
+    line-height: 150%;
+    resize:vertical;
+  }
+  
+  [type="submit"] {
+    width: 100%;
+    border-radius:5px;
+    border:0;
+    cursor:pointer;
+    color:white;
+    font-size:24px;
+    padding-top:10px;
+    padding-bottom:10px;
+    transition: all 0.3s;
+    margin-top:-4px;
+    font-weight:700;
+  }
+
+
+
+/* ------------------------------------------------------------
+
+    SPLIT TEST A
+    Alt stylingen fra test A skrives her 
+
+------------------------------------------------------------- */
+.split_a header,
+.split_a .btn.split_a, .split_a input.split_a{
+    background-color: sandybrown;
+}
+
+
+.split_a .img_frame{
+    border:sandybrown 10px solid;
+}
+
+.split_a .feedback-input{
+    border:sandybrown 2px solid;
+}
+
+
+/* ------------------------------------------------------------
+
+    SPLIT TEST B
+    Alt stylingen fra test B skrives her 
+    
+------------------------------------------------------------- */
+.split_b header,
+.split_b .btn.split_b, .split_b input.split_b{
+    background-color: rgb(201, 77, 236);
+}
+
+
+.split_b .img_frame{
+    border: rgb(201, 77, 236) 10px solid;
+}
+
+.split_b .feedback-input{
+    border: rgb(201, 77, 236) 2px solid;
+}
+
+
+
+
+
+/* ------------------------------------------------------------
+
+    HELP CLASSES
+    For Debugging 
+    
+------------------------------------------------------------- */
+
+.red{
+    color: red;
+}
+
+.red-bg{
+    background: red;
+}
+
+.blue{
+    color: blue;
+}
+
+.blue-bg{
+    background: blue;
+}
+
+.green{
+    color: rgb(9, 255, 9);
+}
+
+.green-bg{
+    background: rgb(9, 255, 9);
+}
